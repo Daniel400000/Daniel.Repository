@@ -66,3 +66,4 @@ These are examples, not implemented dependencies: a REST API, PostgreSQL for tra
 ## Portfolio note
 
 Created as a fictional architecture exercise. No claim is made that any component is deployed or that the architecture is certified or compliant with a particular regulation.
+![Fintech transaction review architecture with AI assistance](architecture.png)![Fintech transaction review architecture with AI assistance](architecture.png)
